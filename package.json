@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Ethiopian Parlor Bingo Game connected to Ardi Game Zone Wallet API",
   "scripts": {
+    "prebuild": "npm install --prefix client",
     "build": "cd client && npm run build",
     "server": "cd server && npm start",
     "start": "node server/src/server.js",
@@ -14,8 +15,7 @@
     "ethiopia",
     "ardi",
     "game-zone",
-    "telegram-mini-app",
-    "parlor-game"
+    "telegram-mini-app"
   ],
   "author": "Antigravity",
   "license": "MIT"
